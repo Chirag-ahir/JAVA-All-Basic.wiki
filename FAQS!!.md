@@ -1,0 +1,1 @@
+Package name in JAVA can not be start with java.compugen.serialization like that. If you start package name with JAVA it will throw an JNI Error and you program will not execute.
